@@ -53,7 +53,7 @@ curl http://localhost:8080/api/pos
 ```
 POS by ID:
 ```shell
-curl http://localhost:8080/api/pos/1 # add valid POS id here
+curl http://localhost:8080/api/pos/5  # add any valid POS id here
 ```
 
 #### Create POS
@@ -61,6 +61,8 @@ curl http://localhost:8080/api/pos/1 # add valid POS id here
 ```shell
 curl --header "Content-Type: application/json" --request POST --data '{"name":"New Café","description":"Description","type":"CAFE","campus":"ALTSTADT","street":"Hauptstraße","houseNumber":"100","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos
 ```
+Example: 
+curl --header "Content-Type: application/json" --request POST --data '{"name":"Bäckerei Kohlmann","description":"Terrible Reviews","type":"BAKERY","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"370","postalCode":69120,"city":"Heidelberg"}' http://localhost:8080/api/pos
 
 #### Update POS
 
